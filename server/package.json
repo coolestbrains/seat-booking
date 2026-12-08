@@ -1,0 +1,19 @@
+{
+    "name":  "seat-booking-server",
+    "version":  "1.0.0",
+    "main":  "server.js",
+    "scripts":  {
+                    "start":  "node server.js",
+                    "crowd-test":  "node scripts/crowd-test.js"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "description":  "",
+    "dependencies":  {
+                         "better-sqlite3":  "^11.10.0",
+                         "express":  "^4.22.3"
+                     }
+}
